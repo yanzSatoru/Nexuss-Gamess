@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Daftar game populer: Mobile Legends, PUBG Mobile, dan Free Fire."
+        />
+        <title>Games | NEXUS GAMES</title>
+        <link
+            rel="icon"
+            type="image/jpeg"
+            href="assets/images/nexus-mark.jpg"
+        />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="container nav-wrap">
+                <a
+                    class="brand"
+                    href="index.html"
+                    aria-label="Nexus Games Home"
+                >
+                    <span class="brand-mark">N</span>
+                    <span class="brand-name">
+                        NEXUS GAMES
+                        <span>PUSAT INFORMASI GAME</span>
+                    </span>
+                </a>
+                <button
+                    class="nav-toggle"
+                    aria-label="Buka navigasi"
+                    aria-expanded="false"
+                >
+                    MENU
+                </button>
+                <nav class="nav-links" aria-label="Navigasi utama">
+                    <a href="index.html">Home</a>
+                    <a href="games.html" class="active">Games</a>
+                    <a href="esport.html">E-sports</a>
+                    <a href="contact.html">Kontak</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="page-hero">
+                <div class="container">
+                    <div class="eyebrow">Daftar game</div>
+                    <h1>Pilih game kamu.</h1>
+                    <p>
+                        Kenali game mobile populer: cara bermain, tips pemula,
+                        dan informasi singkatnya. Klik salah satu kartu untuk
+                        melihat detailnya.
+                    </p>
+                </div>
+            </section>
+            <section class="section">
+                <div class="container">
+                    <div class="toolbar">
+                        <input
+                            class="field search"
+                            type="search"
+                            placeholder="Cari nama game..."
+                            data-search
+                            aria-label="Cari game"
+                        />
+                        <button class="filter-btn active" data-filter="all">
+                            Semua
+                        </button>
+                        <button class="filter-btn" data-filter="moba">
+                            MOBA
+                        </button>
+                        <button class="filter-btn" data-filter="battle-royale">
+                            Battle Royale
+                        </button>
+                    </div>
+                    <div class="grid grid-3">
+                        <a
+                            class="card"
+                            href="mobile-legends.html"
+                            data-card
+                            data-category="moba"
+                        >
+                            <div class="card-art">
+                                <video
+                                    class="card-bg"
+                                    src="assets/video/ml.mp4"
+                                    autoplay
+                                    muted
+                                    loop
+                                    playsinline
+                                ></video>
+                                <strong>Mobile Legends: Bang Bang</strong>
+                            </div>
+                            <div class="card-body">
+                                <span class="tag">Mobile · MOBA</span>
+                                <h3>Mobile Legends: Bang Bang</h3>
+                                <p>
+                                    Game MOBA mobile dengan pertandingan
+                                    berbasis kerja sama tim.
+                                </p>
+                                <span class="card-more">Lihat detail ↗</span>
+                            </div>
+                        </a>
+                        <a
+                            class="card"
+                            href="pubg-mobile.html"
+                            data-card
+                            data-category="battle-royale"
+                        >
+                            <div class="card-art">
+                                <video
+                                    class="card-bg"
+                                    src="assets/video/pubg.mp4"
+                                    autoplay
+                                    muted
+                                    loop
+                                    playsinline
+                                ></video>
+                                <strong>PUBG Mobile</strong>
+                            </div>
+                            <div class="card-body">
+                                <span class="tag">Mobile · Battle Royale</span>
+                                <h3>PUBG Mobile</h3>
+                                <p>
+                                    Game survival battle royale dengan ekosistem
+                                    turnamen.
+                                </p>
+                                <span class="card-more">Lihat detail ↗</span>
+                            </div>
+                        </a>
+                        <a
+                            class="card"
+                            href="free-fire.html"
+                            data-card
+                            data-category="battle-royale"
+                        >
+                            <div class="card-art">
+                                <video
+                                    class="card-bg"
+                                    src="assets/video/ff.mp4"
+                                    autoplay
+                                    muted
+                                    loop
+                                    playsinline
+                                ></video>
+                                <strong>Free Fire</strong>
+                            </div>
+                            <div class="card-body">
+                                <span class="tag">Mobile · Battle Royale</span>
+                                <h3>Free Fire</h3>
+                                <p>
+                                    Game battle royale mobile dengan format
+                                    kompetitif.
+                                </p>
+                                <span class="card-more">Lihat detail ↗</span>
+                            </div>
+                        </a>
+                        <div class="empty-state" data-empty hidden>
+                            Game tidak ditemukan. Coba kata kunci atau kategori
+                            lain.
+                        </div>
+                    </div>
+                    <p class="notice" style="margin-top: 25px">
+                        Catatan: website ini masih dalam tahap pengembangan,
+                        jadi baru tiga game yang ditampilkan.
+                    </p>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container footer-wrap">
+                <div>
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">N</span>
+                        <span class="brand-name">
+                            NEXUS GAMES
+                            <span>INFO GAME, MUDAH DIPAHAMI</span>
+                        </span>
+                    </a>
+                    <p class="footer-note">
+                        Website informasi seputar dunia game: kenali game
+                        populer, cara bermain, dan tips untuk pemula.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="contact.html">Kontak</a>
+                </div>
+                <div class="footer-note">
+                    ©
+                    <span data-year></span>
+                    NEXUS GAMES. Student project.
+                </div>
+            </div>
+        </footer>
+        <button class="back-top" aria-label="Kembali ke atas">↑</button>
+        <script src="js/main.js"></script>
+    </body>
+</html>
